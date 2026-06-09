@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+wifi_signal_log.csv
+.DS_Store
